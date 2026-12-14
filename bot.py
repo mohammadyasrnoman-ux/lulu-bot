@@ -1,9 +1,6 @@
 import requests, time, random
-
-TOKEN = 8788759865:AAFr3Xxe5vibZXJEVKh1XMVKJKdPSWXUfes"
+T O K E N = "8788759865:AAFr3Xxe5vibZXJEVKh1XMVKJKdPSWXUfes"
 URL = f"https://api.telegram.org/bot{TOKEN}/"
-URL = f"https://api.telegram.org/bot{TOKEN}/"
-
 def api(m, d=None):
     return requests.post(URL + m, data=d).json()
 
